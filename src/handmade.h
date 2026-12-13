@@ -1,5 +1,26 @@
 #pragma once
 
+/*
+ * TODO:
+ * - Ввод с геймпада
+ * - Вывод звука
+ * ```
+ *  if (SDL_GetAudioStreamQueued(stream) < minimum_audio) {
+ *    static float samples[512]; 
+ *    int i;
+ *    for (i = 0; i < SDL_arraysize(samples); i++) {
+ *      const int freq = 440;
+ *      const float phase = current_sine_sample * freq / 8000.0f;
+ *      samples[i] = SDL_sinf(phase * 2 * SDL_PI_F);
+ *      current_sine_sample++;
+ *    }
+ *    current_sine_sample %= 8000;
+ *    SDL_PutAudioStreamData(stream, samples, sizeof (samples));
+ *  }
+ * ```
+ * - 
+ **/
+
 #include <cstdint>
 typedef int8_t  i8;
 typedef int16_t i16;

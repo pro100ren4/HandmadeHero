@@ -6,11 +6,9 @@
 #include "handmade.h"
 #include "handmade.cpp"
 
-constexpr int WIDTH = 1280;
-constexpr int HEIGHT = 720;
-
-// RGBA pixel buffer.
-u32 framebuffer_data[WIDTH * HEIGHT];
+static int WIDTH = 1280;
+static int HEIGHT = 720;
+static u32 framebuffer_data[WIDTH * HEIGHT];
 
 
 int main(int argc, char* argv[]) {
